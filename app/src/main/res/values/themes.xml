@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ToLoanLender" parent="Theme.AppCompat.Light.NoActionBar"/>
+
+    <style name="Theme.ToLoanLender.Splash" parent="Theme.SplashScreen">
+
+        <item name="windowSplashScreenBackground">@color/white</item>
+
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/app_logo</item>
+
+        <item name="windowSplashScreenAnimationDuration">5000</item>
+
+        <item name="postSplashScreenTheme">@style/Theme.ToLoanLender</item>
+
+    </style>
+</resources>
